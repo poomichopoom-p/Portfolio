@@ -1,6 +1,9 @@
 const socialLinks = [
-  { label: 'GitHub', href: 'https://github.com/poomichopoom-p' },
-  { label: 'LinkedIn', href: 'www.linkedin.com/in/thonwatchara-poomicho-68090521a' },
+  { label: "GitHub", href: "https://github.com/poomichopoom-p" },
+  {
+    label: "LinkedIn",
+    href: "https://www.linkedin.com/in/thonwatchara-poomicho-68090521a/?locale=th",
+  },
   /*{ label: 'Twitter', href: 'https://twitter.com' },
   { label: 'Dev.to', href: 'https://dev.to' },*/
 ];

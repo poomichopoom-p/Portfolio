@@ -12,9 +12,9 @@ export default function Blog() {
           viewport={{ once: true }}
           transition={{ duration: 0.5 }}
         >
-          <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">Blog</h2>
+          <h2 className="text-3xl md:text-4xl font-bold text-white mb-2">Portfolio</h2>
           <p className="text-gray-400 mb-12 max-w-lg">
-            Thoughts, tutorials, and things I've learned along the way.
+            This is the work I created and my experience.
           </p>
         </motion.div>
 
